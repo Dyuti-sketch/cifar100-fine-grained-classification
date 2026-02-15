@@ -1,0 +1,23 @@
+CIFAR-100 Fine-Grained Image Classification
+
+Models
+	•	Custom CNN
+	•	Transfer Learning (MobileNetV2)
+
+Dataset
+	•	60,000 images
+	•	100 classes
+	•	32x32 RGB
+
+Results
+
+Custom CNN Accuracy: 18.00%
+Transfer Model Accuracy: 11.72%
+Top-5 Accuracy: (write your value after running)
+
+Techniques
+	•	Data Augmentation
+	•	Batch Normalization
+	•	Dropout
+	•	Learning Rate Scheduling
+	•	Fine-tuning

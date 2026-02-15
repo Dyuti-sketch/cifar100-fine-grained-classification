@@ -1,0 +1,4 @@
+Torch 
+Torch vision
+Numpy
+Matplotlib
